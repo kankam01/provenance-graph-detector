@@ -33,3 +33,13 @@ def summarize_event(event):
                 "exe": fields.get("exe"),
             }
     return None        
+
+
+
+def build_edges(summaries):
+    """Return (parent pid, child pid) pairs from event summaries."""
+    edges = []
+    for item in summaries:
+        if item and item["ppid"] and item["pid"]:
+            edges.append((item["ppid"], item["pid"]))
+    return edges        
