@@ -20,3 +20,16 @@ def group_events(lines):
         if match:
             events.setdefault(match.group(1), []).append(line)
     return list(events.values())
+
+
+def summarize_event(event):
+    """Return pid, ppid and exe from the SYSCALL line of one event."""
+    for line in event:
+        if line.startswith("type=SYSCALL"):
+            fields = parse_fields(line)
+            return {
+                "pid": fields.get("pid"),
+                "ppid": fields.get("ppid"),
+                "exe": fields.get("exe"),
+            }
+    return None        
