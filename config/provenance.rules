@@ -1,2 +1,5 @@
 -a always,exit -F arch=b64 -S execve -F auid>=1000 -F auid!=unset -k proc_exec
 -a always,exit -F arch=b32 -S execve -F auid>=1000 -F auid!=unset -k proc_exec
+-a always,exit -F arch=b64 -S openat -F dir=/home/kankam/provenance-lab -F success=1 -F auid>=1000 -F auid!=unset -k file_lab
+-w /etc/passwd -p r -k sensitive_read
+-w /etc/shadow -p r -k sensitive_read
