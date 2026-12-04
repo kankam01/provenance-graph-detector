@@ -7,3 +7,16 @@ FIELD_PATTERN = re.compile(r"(\w+)=(\S+)")
 def parse_fields(line):
     """Turn key=value text into a dictionary."""
     return dict(FIELD_PATTERN.findall(line)) 
+
+
+AUDIT_ID_PATTERN = re.compile(r"msg=audit\(([^)]+)\)")
+
+
+def group_events(lines):
+    """Group audit lines that belong to the same event."""
+    events = {}
+    for line in lines:
+        match = AUDIT_ID_PATTERN.search(line)
+        if match:
+            events.setdefault(match.group(1), []).append(line)
+    return list(events.values())
