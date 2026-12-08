@@ -43,3 +43,13 @@ def build_edges(summaries):
         if item and item["ppid"] and item["pid"]:
             edges.append((item["ppid"], item["pid"]))
     return edges        
+
+
+def build_program_edges(summaries):
+    """Return(parent exe, child exe) pairs; skip parents we never saw start."""
+    exe_by_pid = {item["pid"]: item["exe"] for item in summaries if item}
+    edges = []
+    for item in summaries:
+        if item and item["ppid"] in exe_by_pid:
+            edges.append((exe_by_pid[item["ppid"]],item["exe"]))
+    return edges        
