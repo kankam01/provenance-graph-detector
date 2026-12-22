@@ -1,30 +1,73 @@
 # provenance-graph-detector
 
-A Python project building toward provenance-based detection of suspicious behaviour on Linux using auditd logs.
+Detects rare, suspicious process behaviour on Linux by rebuilding the provenance graph from `auditd` logs.
 
-The project turns audit records into process relationships, laying the foundation for a graph that can help investigate how activity unfolds. Development currently focuses on event parsing and parent-child process edges, with graph analysis and detection planned next.
+Provenance is the record of how something came to be. For a running process, that record is the chain of programs that spawned it. This project reconstructs that chain as a directed graph, then ranks parent to child relationships by two things at once: how rare the pair is, and how much of the graph passes through the parent.
 
-## What it does
+## Why rarity alone is not enough
 
-- Defines audit events to monitor. config/provenance.rules is an auditd ruleset covering:
-  - program starts (execve, 64-bit and 32-bit) by logged-in users, keyed proc_exec
-  - successful file opens in a monitored folder, keyed file_lab
-  - reads of /etc/passwd and /etc/shadow, keyed sensitive_read
-- Parses audit output. src/parse_audit.py turns ausearch output into structured data:
-  - parse_fields(line) reads key=value text into a dictionary
-  - group_events(lines) groups lines that belong to the same audit event
-  - summarize_event(event) extracts pid, ppid and exe from an event's SYSCALL record
-- Builds process relationships. build_edges(summaries) produces (parent pid, child pid) pairs, the edges of the provenance graph.
+Flagging every process pair that never appeared in a baseline sounds sensible and fails immediately. A real capture is full of housekeeping that happens once, boot scripts, package hooks, desktop helpers, and all of it looks novel. On a 25,635 event capture, 21.8% of the distinct pairs in the held out window had never been seen, and the top of a rarity only ranking was entirely background noise.
 
-## Roadmap
+A structural term fixes most of it. A parent that carries a large share of the graph is a shell, a scheduler or a package manager, so a rare pair hanging off it is usually routine. A rare pair hanging off a leaf is worth looking at.
 
-- Store the edges as a graph
-- Measure how rare each parent-child relationship is
-- Flag rare, suspicious process and file behaviour
+```
+score = rarity x (1 + bridging centrality)
+```
 
-## Tech
+## Results
 
-Python, Linux auditd and ausearch.
+Five process pairs were planted to look malicious and ranked against 293 legitimate pairs:
+
+- on rarity alone they landed at positions 65 to 69
+- with the structural term they landed at positions 1 to 5, a precision at 10 of 0.50
+
+So the detector separates attack shaped behaviour from housekeeping on the same capture. It does not catch an attacker working entirely through binaries already common in the baseline. That is the next piece of work, and the current scoring does not claim to solve it.
+
+## How it works
+
+1. Collect: `config/provenance.rules` is an `auditd` ruleset recording process starts (`execve`), file opens inside a watched directory, and reads of `/etc/passwd` and `/etc/shadow`.
+2. Parse: `src/parse_audit.py` groups the raw records that belong to a single audit event, then extracts pid, ppid and the program path.
+3. Build: `src/graph.py` turns parent to child pairs into a networkx graph and computes bridging centrality for each program.
+4. Score: `src/detect.py` ranks pairs by rarity multiplied by one plus bridging centrality.
+5. Report: `make_report.py` writes a summary, a ranked CSV and a graph image in one run.
+
+## Running it
+
+```
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Capture a window of activity, then build the report:
+
+```
+sudo ausearch -k proc_exec -i > data/capture.txt
+python3 make_report.py data/capture.txt
+```
+
+Everything lands in `reports/`: `summary.txt`, `ranked_pairs.csv` and `graph.png`. `data/` is git ignored because raw audit logs are large and contain host detail.
+
+## Layout
+
+```
+config/provenance.rules   auditd ruleset
+src/parse_audit.py        event grouping and field extraction
+src/graph.py              graph construction and bridging centrality
+src/detect.py             rarity scoring
+src/report.py             summary, CSV and graph output
+make_report.py            one command end to end
+```
+
+## Limitations
+
+- Baseline length drives everything. A short capture produces a small, dense graph where bridging centrality saturates near 0.8 for every program and stops separating anything. The scoring needs hours of ordinary activity before the numbers mean something.
+- An attacker using binaries already present in the baseline will not be flagged by rarity.
+- File level edges are collected by the ruleset but the detector currently ranks process pairs only.
+
+## Built with
+
+Python, Linux `auditd` and `ausearch`, networkx, matplotlib.
 
 ## License
 
