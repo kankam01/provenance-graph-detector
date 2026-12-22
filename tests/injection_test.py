@@ -1,9 +1,18 @@
-"""Plant known-bad program pairs and report where the detector ranks them."""
+"""Plant five known-bad pairs in the test part and print where each ranks, with precision at 10 and 20."""
+import sys
+from pathlib import Path
+
 import networkx as nx
+
+# This file sits one level below the repo root, so put the root on the path and
+# the src package imports without the reader having to set PYTHONPATH.
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from src.detect import drop_noise, score_pairs, seen_programs
 from src.graph import build_graph, load_program_edges
 from src.parse_audit import count_pairs, split_edges
+
+DEFAULT_INPUT = "examples/sample_capture.txt"
 
 # Pairs a compromise tends to leave behind. They are appended to the test part,
 # so they look like something that happened after the baseline was learned.
@@ -35,7 +44,8 @@ def show_top(rows, limit=10):
 def report(rows, label):
     """Print planted ranks, hits at 10 and 20, and the head of one ranking."""
     print(f"\n=== {label} ===")
-    print(f"ranked pairs: {len(rows)}")
+    # The planted pairs are extra, so say so rather than call this the last 20%.
+    print(f"distinct pairs scored (last 20% plus planted): {len(rows)}")
     for pair in PLANTED:
         parent, child = pair
         position = rank_of(rows, pair)
@@ -56,7 +66,12 @@ def report(rows, label):
 
 
 def main():
-    edges = load_program_edges("data/proc_exec_sample.txt")
+    """Score the log twice, once on rarity alone and once with the novelty term."""
+    path = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_INPUT
+    if not Path(path).exists():
+        raise SystemExit(f"no such log: {path}")
+
+    edges = load_program_edges(path)
     cleaned, dropped = drop_noise(edges)
     baseline_edges, check_edges = split_edges(cleaned)
 
@@ -64,6 +79,7 @@ def main():
     betweenness = nx.betweenness_centrality(build_graph(baseline_edges))
     baseline_programs = seen_programs(baseline_edges)
 
+    print(f"input: {path}")
     print(f"pairs read: {len(edges)}  kept: {len(cleaned)}  "
           f"baseline: {len(baseline_edges)}  test: {len(check_edges)}")
     print(f"dropped: {dropped['self_loops']} self-loops, {dropped['boot']} boot-time, "

@@ -1,0 +1,948 @@
+type=SYSCALL msg=audit(12/22/2026 09:00:00.000:1000) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1 pid=1401 auid=user uid=user gid=user tty=pts0 comm=systemd exe=/usr/lib/systemd/systemd key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:00.000:1000) : argc=1 a0=/usr/lib/systemd/systemd
+type=CWD msg=audit(12/22/2026 09:00:00.000:1000) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:01.001:1001) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1402 auid=user uid=user gid=user tty=pts0 comm=dbus-daemon exe=/usr/bin/dbus-daemon key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:01.001:1001) : argc=1 a0=/usr/bin/dbus-daemon
+type=CWD msg=audit(12/22/2026 09:00:01.001:1001) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:02.002:1002) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1403 auid=user uid=user gid=user tty=pts0 comm=dbus-daemon exe=/usr/bin/dbus-daemon key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:02.002:1002) : argc=1 a0=/usr/bin/dbus-daemon
+type=CWD msg=audit(12/22/2026 09:00:02.002:1002) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:03.003:1003) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1404 auid=user uid=user gid=user tty=pts0 comm=dbus-daemon exe=/usr/bin/dbus-daemon key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:03.003:1003) : argc=1 a0=/usr/bin/dbus-daemon
+type=CWD msg=audit(12/22/2026 09:00:03.003:1003) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:04.004:1004) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1405 auid=user uid=user gid=user tty=pts0 comm=dbus-daemon exe=/usr/bin/dbus-daemon key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:04.004:1004) : argc=1 a0=/usr/bin/dbus-daemon
+type=CWD msg=audit(12/22/2026 09:00:04.004:1004) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:05.005:1005) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1406 auid=user uid=user gid=user tty=pts0 comm=dbus-daemon exe=/usr/bin/dbus-daemon key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:05.005:1005) : argc=1 a0=/usr/bin/dbus-daemon
+type=CWD msg=audit(12/22/2026 09:00:05.005:1005) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:06.006:1006) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1407 auid=user uid=user gid=user tty=pts0 comm=systemd-logind exe=/usr/lib/systemd/systemd-logind key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:06.006:1006) : argc=1 a0=/usr/lib/systemd/systemd-logind
+type=CWD msg=audit(12/22/2026 09:00:06.006:1006) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:07.007:1007) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1408 auid=user uid=user gid=user tty=pts0 comm=systemd-logind exe=/usr/lib/systemd/systemd-logind key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:07.007:1007) : argc=1 a0=/usr/lib/systemd/systemd-logind
+type=CWD msg=audit(12/22/2026 09:00:07.007:1007) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:08.008:1008) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1409 auid=user uid=user gid=user tty=pts0 comm=systemd-logind exe=/usr/lib/systemd/systemd-logind key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:08.008:1008) : argc=1 a0=/usr/lib/systemd/systemd-logind
+type=CWD msg=audit(12/22/2026 09:00:08.008:1008) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:09.009:1009) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1410 auid=user uid=user gid=user tty=pts0 comm=systemd-logind exe=/usr/lib/systemd/systemd-logind key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:09.009:1009) : argc=1 a0=/usr/lib/systemd/systemd-logind
+type=CWD msg=audit(12/22/2026 09:00:09.009:1009) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:10.010:1010) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1411 auid=user uid=user gid=user tty=pts0 comm=NetworkManager exe=/usr/sbin/NetworkManager key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:10.010:1010) : argc=1 a0=/usr/sbin/NetworkManager
+type=CWD msg=audit(12/22/2026 09:00:10.010:1010) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:11.011:1011) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1412 auid=user uid=user gid=user tty=pts0 comm=NetworkManager exe=/usr/sbin/NetworkManager key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:11.011:1011) : argc=1 a0=/usr/sbin/NetworkManager
+type=CWD msg=audit(12/22/2026 09:00:11.011:1011) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:12.012:1012) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1413 auid=user uid=user gid=user tty=pts0 comm=NetworkManager exe=/usr/sbin/NetworkManager key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:12.012:1012) : argc=1 a0=/usr/sbin/NetworkManager
+type=CWD msg=audit(12/22/2026 09:00:12.012:1012) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:13.013:1013) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1414 auid=user uid=user gid=user tty=pts0 comm=NetworkManager exe=/usr/sbin/NetworkManager key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:13.013:1013) : argc=1 a0=/usr/sbin/NetworkManager
+type=CWD msg=audit(12/22/2026 09:00:13.013:1013) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:14.014:1014) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1415 auid=user uid=user gid=user tty=pts0 comm=cron exe=/usr/sbin/cron key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:14.014:1014) : argc=1 a0=/usr/sbin/cron
+type=CWD msg=audit(12/22/2026 09:00:14.014:1014) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:15.015:1015) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1416 auid=user uid=user gid=user tty=pts0 comm=cron exe=/usr/sbin/cron key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:15.015:1015) : argc=1 a0=/usr/sbin/cron
+type=CWD msg=audit(12/22/2026 09:00:15.015:1015) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:16.016:1016) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1417 auid=user uid=user gid=user tty=pts0 comm=cron exe=/usr/sbin/cron key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:16.016:1016) : argc=1 a0=/usr/sbin/cron
+type=CWD msg=audit(12/22/2026 09:00:16.016:1016) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:17.017:1017) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1418 auid=user uid=user gid=user tty=pts0 comm=cron exe=/usr/sbin/cron key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:17.017:1017) : argc=1 a0=/usr/sbin/cron
+type=CWD msg=audit(12/22/2026 09:00:17.017:1017) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:18.018:1018) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1419 auid=user uid=user gid=user tty=pts0 comm=snapd exe=/usr/bin/snapd key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:18.018:1018) : argc=1 a0=/usr/bin/snapd
+type=CWD msg=audit(12/22/2026 09:00:18.018:1018) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:19.019:1019) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1420 auid=user uid=user gid=user tty=pts0 comm=snapd exe=/usr/bin/snapd key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:19.019:1019) : argc=1 a0=/usr/bin/snapd
+type=CWD msg=audit(12/22/2026 09:00:19.019:1019) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:20.020:1020) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1421 auid=user uid=user gid=user tty=pts0 comm=snapd exe=/usr/bin/snapd key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:20.020:1020) : argc=1 a0=/usr/bin/snapd
+type=CWD msg=audit(12/22/2026 09:00:20.020:1020) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:21.021:1021) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1422 auid=user uid=user gid=user tty=pts0 comm=snapd exe=/usr/bin/snapd key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:21.021:1021) : argc=1 a0=/usr/bin/snapd
+type=CWD msg=audit(12/22/2026 09:00:21.021:1021) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:22.022:1022) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1423 auid=user uid=user gid=user tty=pts0 comm=gdm exe=/usr/bin/gdm key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:22.022:1022) : argc=1 a0=/usr/bin/gdm
+type=CWD msg=audit(12/22/2026 09:00:22.022:1022) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:23.023:1023) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1424 auid=user uid=user gid=user tty=pts0 comm=gdm exe=/usr/bin/gdm key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:23.023:1023) : argc=1 a0=/usr/bin/gdm
+type=CWD msg=audit(12/22/2026 09:00:23.023:1023) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:24.024:1024) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1425 auid=user uid=user gid=user tty=pts0 comm=gdm exe=/usr/bin/gdm key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:24.024:1024) : argc=1 a0=/usr/bin/gdm
+type=CWD msg=audit(12/22/2026 09:00:24.024:1024) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:25.025:1025) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1401 pid=1426 auid=user uid=user gid=user tty=pts0 comm=gdm exe=/usr/bin/gdm key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:25.025:1025) : argc=1 a0=/usr/bin/gdm
+type=CWD msg=audit(12/22/2026 09:00:25.025:1025) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:26.026:1026) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1426 pid=1427 auid=user uid=user gid=user tty=pts0 comm=gnome-shell exe=/usr/bin/gnome-shell key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:26.026:1026) : argc=1 a0=/usr/bin/gnome-shell
+type=CWD msg=audit(12/22/2026 09:00:26.026:1026) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:27.027:1027) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1426 pid=1428 auid=user uid=user gid=user tty=pts0 comm=gnome-shell exe=/usr/bin/gnome-shell key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:27.027:1027) : argc=1 a0=/usr/bin/gnome-shell
+type=CWD msg=audit(12/22/2026 09:00:27.027:1027) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:28.028:1028) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1426 pid=1429 auid=user uid=user gid=user tty=pts0 comm=gnome-shell exe=/usr/bin/gnome-shell key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:28.028:1028) : argc=1 a0=/usr/bin/gnome-shell
+type=CWD msg=audit(12/22/2026 09:00:28.028:1028) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:29.029:1029) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1426 pid=1430 auid=user uid=user gid=user tty=pts0 comm=gnome-shell exe=/usr/bin/gnome-shell key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:29.029:1029) : argc=1 a0=/usr/bin/gnome-shell
+type=CWD msg=audit(12/22/2026 09:00:29.029:1029) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:30.030:1030) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1431 auid=user uid=user gid=user tty=pts0 comm=gnome-terminal-server exe=/usr/bin/gnome-terminal-server key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:30.030:1030) : argc=1 a0=/usr/bin/gnome-terminal-server
+type=CWD msg=audit(12/22/2026 09:00:30.030:1030) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:31.031:1031) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1432 auid=user uid=user gid=user tty=pts0 comm=gnome-terminal-server exe=/usr/bin/gnome-terminal-server key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:31.031:1031) : argc=1 a0=/usr/bin/gnome-terminal-server
+type=CWD msg=audit(12/22/2026 09:00:31.031:1031) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:32.032:1032) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1433 auid=user uid=user gid=user tty=pts0 comm=gnome-terminal-server exe=/usr/bin/gnome-terminal-server key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:32.032:1032) : argc=1 a0=/usr/bin/gnome-terminal-server
+type=CWD msg=audit(12/22/2026 09:00:32.032:1032) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:33.033:1033) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1434 auid=user uid=user gid=user tty=pts0 comm=gnome-terminal-server exe=/usr/bin/gnome-terminal-server key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:33.033:1033) : argc=1 a0=/usr/bin/gnome-terminal-server
+type=CWD msg=audit(12/22/2026 09:00:33.033:1033) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:34.034:1034) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1435 auid=user uid=user gid=user tty=pts0 comm=gnome-terminal-server exe=/usr/bin/gnome-terminal-server key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:34.034:1034) : argc=1 a0=/usr/bin/gnome-terminal-server
+type=CWD msg=audit(12/22/2026 09:00:34.034:1034) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:35.035:1035) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1436 auid=user uid=user gid=user tty=pts0 comm=nautilus exe=/usr/bin/nautilus key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:35.035:1035) : argc=1 a0=/usr/bin/nautilus
+type=CWD msg=audit(12/22/2026 09:00:35.035:1035) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:36.036:1036) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1437 auid=user uid=user gid=user tty=pts0 comm=nautilus exe=/usr/bin/nautilus key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:36.036:1036) : argc=1 a0=/usr/bin/nautilus
+type=CWD msg=audit(12/22/2026 09:00:36.036:1036) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:37.037:1037) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1438 auid=user uid=user gid=user tty=pts0 comm=nautilus exe=/usr/bin/nautilus key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:37.037:1037) : argc=1 a0=/usr/bin/nautilus
+type=CWD msg=audit(12/22/2026 09:00:37.037:1037) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:38.038:1038) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1439 auid=user uid=user gid=user tty=pts0 comm=nautilus exe=/usr/bin/nautilus key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:38.038:1038) : argc=1 a0=/usr/bin/nautilus
+type=CWD msg=audit(12/22/2026 09:00:38.038:1038) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:39.039:1039) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1440 auid=user uid=user gid=user tty=pts0 comm=code exe=/usr/share/code/code key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:39.039:1039) : argc=1 a0=/usr/share/code/code
+type=CWD msg=audit(12/22/2026 09:00:39.039:1039) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:40.040:1040) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1441 auid=user uid=user gid=user tty=pts0 comm=code exe=/usr/share/code/code key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:40.040:1040) : argc=1 a0=/usr/share/code/code
+type=CWD msg=audit(12/22/2026 09:00:40.040:1040) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:41.041:1041) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1442 auid=user uid=user gid=user tty=pts0 comm=code exe=/usr/share/code/code key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:41.041:1041) : argc=1 a0=/usr/share/code/code
+type=CWD msg=audit(12/22/2026 09:00:41.041:1041) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:42.042:1042) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1443 auid=user uid=user gid=user tty=pts0 comm=code exe=/usr/share/code/code key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:42.042:1042) : argc=1 a0=/usr/share/code/code
+type=CWD msg=audit(12/22/2026 09:00:42.042:1042) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:43.043:1043) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1444 auid=user uid=user gid=user tty=pts0 comm=code exe=/usr/share/code/code key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:43.043:1043) : argc=1 a0=/usr/share/code/code
+type=CWD msg=audit(12/22/2026 09:00:43.043:1043) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:44.044:1044) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1445 auid=user uid=user gid=user tty=pts0 comm=code exe=/usr/share/code/code key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:44.044:1044) : argc=1 a0=/usr/share/code/code
+type=CWD msg=audit(12/22/2026 09:00:44.044:1044) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:45.045:1045) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1446 auid=user uid=user gid=user tty=pts0 comm=code exe=/usr/share/code/code key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:45.045:1045) : argc=1 a0=/usr/share/code/code
+type=CWD msg=audit(12/22/2026 09:00:45.045:1045) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:46.046:1046) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1447 auid=user uid=user gid=user tty=pts0 comm=firefox exe=/usr/lib/firefox/firefox key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:46.046:1046) : argc=1 a0=/usr/lib/firefox/firefox
+type=CWD msg=audit(12/22/2026 09:00:46.046:1046) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:47.047:1047) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1448 auid=user uid=user gid=user tty=pts0 comm=firefox exe=/usr/lib/firefox/firefox key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:47.047:1047) : argc=1 a0=/usr/lib/firefox/firefox
+type=CWD msg=audit(12/22/2026 09:00:47.047:1047) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:48.048:1048) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1449 auid=user uid=user gid=user tty=pts0 comm=firefox exe=/usr/lib/firefox/firefox key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:48.048:1048) : argc=1 a0=/usr/lib/firefox/firefox
+type=CWD msg=audit(12/22/2026 09:00:48.048:1048) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:49.049:1049) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1450 auid=user uid=user gid=user tty=pts0 comm=firefox exe=/usr/lib/firefox/firefox key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:49.049:1049) : argc=1 a0=/usr/lib/firefox/firefox
+type=CWD msg=audit(12/22/2026 09:00:49.049:1049) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:50.050:1050) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1451 auid=user uid=user gid=user tty=pts0 comm=firefox exe=/usr/lib/firefox/firefox key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:50.050:1050) : argc=1 a0=/usr/lib/firefox/firefox
+type=CWD msg=audit(12/22/2026 09:00:50.050:1050) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:51.051:1051) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1452 auid=user uid=user gid=user tty=pts0 comm=firefox exe=/usr/lib/firefox/firefox key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:51.051:1051) : argc=1 a0=/usr/lib/firefox/firefox
+type=CWD msg=audit(12/22/2026 09:00:51.051:1051) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:52.052:1052) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1430 pid=1453 auid=user uid=user gid=user tty=pts0 comm=firefox exe=/usr/lib/firefox/firefox key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:52.052:1052) : argc=1 a0=/usr/lib/firefox/firefox
+type=CWD msg=audit(12/22/2026 09:00:52.052:1052) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:53.053:1053) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1435 pid=1454 auid=user uid=user gid=user tty=pts0 comm=bash exe=/usr/bin/bash key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:53.053:1053) : argc=1 a0=/usr/bin/bash
+type=CWD msg=audit(12/22/2026 09:00:53.053:1053) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:54.054:1054) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1435 pid=1455 auid=user uid=user gid=user tty=pts0 comm=bash exe=/usr/bin/bash key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:54.054:1054) : argc=1 a0=/usr/bin/bash
+type=CWD msg=audit(12/22/2026 09:00:54.054:1054) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:55.055:1055) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1435 pid=1456 auid=user uid=user gid=user tty=pts0 comm=bash exe=/usr/bin/bash key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:55.055:1055) : argc=1 a0=/usr/bin/bash
+type=CWD msg=audit(12/22/2026 09:00:55.055:1055) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:56.056:1056) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1435 pid=1457 auid=user uid=user gid=user tty=pts0 comm=bash exe=/usr/bin/bash key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:56.056:1056) : argc=1 a0=/usr/bin/bash
+type=CWD msg=audit(12/22/2026 09:00:56.056:1056) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:57.057:1057) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1435 pid=1458 auid=user uid=user gid=user tty=pts0 comm=bash exe=/usr/bin/bash key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:57.057:1057) : argc=1 a0=/usr/bin/bash
+type=CWD msg=audit(12/22/2026 09:00:57.057:1057) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:58.058:1058) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1435 pid=1459 auid=user uid=user gid=user tty=pts0 comm=bash exe=/usr/bin/bash key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:58.058:1058) : argc=1 a0=/usr/bin/bash
+type=CWD msg=audit(12/22/2026 09:00:58.058:1058) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:00:59.059:1059) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1435 pid=1460 auid=user uid=user gid=user tty=pts0 comm=bash exe=/usr/bin/bash key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:00:59.059:1059) : argc=1 a0=/usr/bin/bash
+type=CWD msg=audit(12/22/2026 09:00:59.059:1059) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:00.060:1060) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1435 pid=1461 auid=user uid=user gid=user tty=pts0 comm=bash exe=/usr/bin/bash key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:00.060:1060) : argc=1 a0=/usr/bin/bash
+type=CWD msg=audit(12/22/2026 09:01:00.060:1060) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:01.061:1061) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1435 pid=1462 auid=user uid=user gid=user tty=pts0 comm=bash exe=/usr/bin/bash key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:01.061:1061) : argc=1 a0=/usr/bin/bash
+type=CWD msg=audit(12/22/2026 09:01:01.061:1061) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:02.062:1062) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1435 pid=1463 auid=user uid=user gid=user tty=pts0 comm=bash exe=/usr/bin/bash key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:02.062:1062) : argc=1 a0=/usr/bin/bash
+type=CWD msg=audit(12/22/2026 09:01:02.062:1062) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:03.063:1063) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1435 pid=1464 auid=user uid=user gid=user tty=pts0 comm=bash exe=/usr/bin/bash key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:03.063:1063) : argc=1 a0=/usr/bin/bash
+type=CWD msg=audit(12/22/2026 09:01:03.063:1063) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:04.064:1064) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1435 pid=1465 auid=user uid=user gid=user tty=pts0 comm=bash exe=/usr/bin/bash key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:04.064:1064) : argc=1 a0=/usr/bin/bash
+type=CWD msg=audit(12/22/2026 09:01:04.064:1064) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:05.065:1065) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1435 pid=1466 auid=user uid=user gid=user tty=pts0 comm=bash exe=/usr/bin/bash key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:05.065:1065) : argc=1 a0=/usr/bin/bash
+type=CWD msg=audit(12/22/2026 09:01:05.065:1065) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:06.066:1066) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1435 pid=1467 auid=user uid=user gid=user tty=pts0 comm=bash exe=/usr/bin/bash key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:06.066:1066) : argc=1 a0=/usr/bin/bash
+type=CWD msg=audit(12/22/2026 09:01:06.066:1066) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:07.067:1067) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1467 pid=1468 auid=user uid=user gid=user tty=pts0 comm=git exe=/usr/bin/git key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:07.067:1067) : argc=1 a0=/usr/bin/git
+type=CWD msg=audit(12/22/2026 09:01:07.067:1067) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:08.068:1068) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1467 pid=1469 auid=user uid=user gid=user tty=pts0 comm=ssh exe=/usr/bin/ssh key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:08.068:1068) : argc=1 a0=/usr/bin/ssh
+type=CWD msg=audit(12/22/2026 09:01:08.068:1068) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:09.069:1069) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1467 pid=1470 auid=user uid=user gid=user tty=pts0 comm=cat exe=/usr/bin/cat key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:09.069:1069) : argc=1 a0=/usr/bin/cat
+type=CWD msg=audit(12/22/2026 09:01:09.069:1069) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:10.070:1070) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1446 pid=1471 auid=user uid=user gid=user tty=pts0 comm=node exe=/usr/bin/node key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:10.070:1070) : argc=1 a0=/usr/bin/node
+type=CWD msg=audit(12/22/2026 09:01:10.070:1070) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:11.071:1071) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1468 pid=1472 auid=user uid=user gid=user tty=pts0 comm=git-status exe=/usr/lib/git-core/git-status key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:11.071:1071) : argc=1 a0=/usr/lib/git-core/git-status
+type=CWD msg=audit(12/22/2026 09:01:11.071:1071) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:12.072:1072) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1446 pid=1473 auid=user uid=user gid=user tty=pts0 comm=bash exe=/usr/bin/bash key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:12.072:1072) : argc=1 a0=/usr/bin/bash
+type=CWD msg=audit(12/22/2026 09:01:12.072:1072) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:13.073:1073) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1474 auid=user uid=user gid=user tty=pts0 comm=grep exe=/usr/bin/grep key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:13.073:1073) : argc=1 a0=/usr/bin/grep
+type=CWD msg=audit(12/22/2026 09:01:13.073:1073) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:14.074:1074) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1475 auid=user uid=user gid=user tty=pts0 comm=sed exe=/usr/bin/sed key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:14.074:1074) : argc=1 a0=/usr/bin/sed
+type=CWD msg=audit(12/22/2026 09:01:14.074:1074) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:15.075:1075) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1476 auid=user uid=user gid=user tty=pts0 comm=less exe=/usr/bin/less key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:15.075:1075) : argc=1 a0=/usr/bin/less
+type=CWD msg=audit(12/22/2026 09:01:15.075:1075) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:16.076:1076) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1 pid=1477 auid=user uid=user gid=user tty=pts0 comm=python3 exe=/usr/bin/python3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:16.076:1076) : argc=1 a0=/usr/bin/python3
+type=CWD msg=audit(12/22/2026 09:01:16.076:1076) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:17.077:1077) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1478 pid=1478 auid=user uid=user gid=user tty=pts0 comm=python3 exe=/usr/bin/python3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:17.077:1077) : argc=1 a0=/usr/bin/python3
+type=CWD msg=audit(12/22/2026 09:01:17.077:1077) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:18.078:1078) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1479 auid=user uid=user gid=user tty=pts0 comm=gzip exe=/usr/bin/gzip key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:18.078:1078) : argc=1 a0=/usr/bin/gzip
+type=CWD msg=audit(12/22/2026 09:01:18.078:1078) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:19.079:1079) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1480 auid=user uid=user gid=user tty=pts0 comm=python3 exe=/usr/bin/python3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:19.079:1079) : argc=1 a0=/usr/bin/python3
+type=CWD msg=audit(12/22/2026 09:01:19.079:1079) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:20.080:1080) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1481 auid=user uid=user gid=user tty=pts0 comm=grep exe=/usr/bin/grep key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:20.080:1080) : argc=1 a0=/usr/bin/grep
+type=CWD msg=audit(12/22/2026 09:01:20.080:1080) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:21.081:1081) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1 pid=1482 auid=user uid=user gid=user tty=pts0 comm=gcc exe=/usr/bin/gcc key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:21.081:1081) : argc=1 a0=/usr/bin/gcc
+type=CWD msg=audit(12/22/2026 09:01:21.081:1081) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:22.082:1082) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1482 pid=1483 auid=user uid=user gid=user tty=pts0 comm=cc1 exe=/usr/lib/gcc/x86_64-linux-gnu/13/cc1 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:22.082:1082) : argc=1 a0=/usr/lib/gcc/x86_64-linux-gnu/13/cc1
+type=CWD msg=audit(12/22/2026 09:01:22.082:1082) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:23.083:1083) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1468 pid=1484 auid=user uid=user gid=user tty=pts0 comm=git-remote-https exe=/usr/lib/git-core/git-remote-https key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:23.083:1083) : argc=1 a0=/usr/lib/git-core/git-remote-https
+type=CWD msg=audit(12/22/2026 09:01:23.083:1083) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:24.084:1084) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1485 auid=user uid=user gid=user tty=pts0 comm=find exe=/usr/bin/find key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:24.084:1084) : argc=1 a0=/usr/bin/find
+type=CWD msg=audit(12/22/2026 09:01:24.084:1084) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:25.085:1085) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1486 auid=user uid=user gid=user tty=pts0 comm=tar exe=/usr/bin/tar key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:25.085:1085) : argc=1 a0=/usr/bin/tar
+type=CWD msg=audit(12/22/2026 09:01:25.085:1085) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:26.086:1086) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1487 auid=user uid=user gid=user tty=pts0 comm=ssh exe=/usr/bin/ssh key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:26.086:1086) : argc=1 a0=/usr/bin/ssh
+type=CWD msg=audit(12/22/2026 09:01:26.086:1086) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:27.087:1087) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1488 auid=user uid=user gid=user tty=pts0 comm=python3 exe=/usr/bin/python3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:27.087:1087) : argc=1 a0=/usr/bin/python3
+type=CWD msg=audit(12/22/2026 09:01:27.087:1087) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:28.088:1088) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1489 auid=user uid=user gid=user tty=pts0 comm=find exe=/usr/bin/find key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:28.088:1088) : argc=1 a0=/usr/bin/find
+type=CWD msg=audit(12/22/2026 09:01:28.088:1088) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:29.089:1089) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1490 auid=user uid=user gid=user tty=pts0 comm=git exe=/usr/bin/git key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:29.089:1089) : argc=1 a0=/usr/bin/git
+type=CWD msg=audit(12/22/2026 09:01:29.089:1089) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:30.090:1090) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1488 pid=1491 auid=user uid=user gid=user tty=pts0 comm=pip3 exe=/usr/bin/pip3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:30.090:1090) : argc=1 a0=/usr/bin/pip3
+type=CWD msg=audit(12/22/2026 09:01:30.090:1090) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:31.091:1091) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1492 auid=user uid=user gid=user tty=pts0 comm=cat exe=/usr/bin/cat key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:31.091:1091) : argc=1 a0=/usr/bin/cat
+type=CWD msg=audit(12/22/2026 09:01:31.091:1091) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:32.092:1092) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1493 auid=user uid=user gid=user tty=pts0 comm=grep exe=/usr/bin/grep key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:32.092:1092) : argc=1 a0=/usr/bin/grep
+type=CWD msg=audit(12/22/2026 09:01:32.092:1092) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:33.093:1093) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1494 auid=user uid=user gid=user tty=pts0 comm=curl exe=/usr/bin/curl key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:33.093:1093) : argc=1 a0=/usr/bin/curl
+type=CWD msg=audit(12/22/2026 09:01:33.093:1093) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:34.094:1094) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1495 auid=user uid=user gid=user tty=pts0 comm=grep exe=/usr/bin/grep key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:34.094:1094) : argc=1 a0=/usr/bin/grep
+type=CWD msg=audit(12/22/2026 09:01:34.094:1094) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:35.095:1095) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1496 auid=user uid=user gid=user tty=pts0 comm=mkdir exe=/usr/bin/mkdir key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:35.095:1095) : argc=1 a0=/usr/bin/mkdir
+type=CWD msg=audit(12/22/2026 09:01:35.095:1095) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:36.096:1096) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1497 auid=user uid=user gid=user tty=pts0 comm=find exe=/usr/bin/find key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:36.096:1096) : argc=1 a0=/usr/bin/find
+type=CWD msg=audit(12/22/2026 09:01:36.096:1096) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:37.097:1097) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1498 auid=user uid=user gid=user tty=pts0 comm=grep exe=/usr/bin/grep key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:37.097:1097) : argc=1 a0=/usr/bin/grep
+type=CWD msg=audit(12/22/2026 09:01:37.097:1097) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:38.098:1098) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1499 auid=user uid=user gid=user tty=pts0 comm=vim exe=/usr/bin/vim key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:38.098:1098) : argc=1 a0=/usr/bin/vim
+type=CWD msg=audit(12/22/2026 09:01:38.098:1098) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:39.099:1099) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1500 auid=user uid=user gid=user tty=pts0 comm=find exe=/usr/bin/find key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:39.099:1099) : argc=1 a0=/usr/bin/find
+type=CWD msg=audit(12/22/2026 09:01:39.099:1099) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:40.100:1100) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1490 pid=1501 auid=user uid=user gid=user tty=pts0 comm=git-status exe=/usr/lib/git-core/git-status key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:40.100:1100) : argc=1 a0=/usr/lib/git-core/git-status
+type=CWD msg=audit(12/22/2026 09:01:40.100:1100) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:41.101:1101) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1502 auid=user uid=user gid=user tty=pts0 comm=head exe=/usr/bin/head key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:41.101:1101) : argc=1 a0=/usr/bin/head
+type=CWD msg=audit(12/22/2026 09:01:41.101:1101) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:42.102:1102) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1503 auid=user uid=user gid=user tty=pts0 comm=du exe=/usr/bin/du key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:42.102:1102) : argc=1 a0=/usr/bin/du
+type=CWD msg=audit(12/22/2026 09:01:42.102:1102) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:43.103:1103) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1504 auid=user uid=user gid=user tty=pts0 comm=vim exe=/usr/bin/vim key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:43.103:1103) : argc=1 a0=/usr/bin/vim
+type=CWD msg=audit(12/22/2026 09:01:43.103:1103) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:44.104:1104) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1505 auid=user uid=user gid=user tty=pts0 comm=cp exe=/usr/bin/cp key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:44.104:1104) : argc=1 a0=/usr/bin/cp
+type=CWD msg=audit(12/22/2026 09:01:44.104:1104) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:45.105:1105) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1506 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:45.105:1105) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:01:45.105:1105) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:46.106:1106) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1490 pid=1507 auid=user uid=user gid=user tty=pts0 comm=gpg exe=/usr/bin/gpg key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:46.106:1106) : argc=1 a0=/usr/bin/gpg
+type=CWD msg=audit(12/22/2026 09:01:46.106:1106) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:47.107:1107) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1508 auid=user uid=user gid=user tty=pts0 comm=df exe=/usr/bin/df key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:47.107:1107) : argc=1 a0=/usr/bin/df
+type=CWD msg=audit(12/22/2026 09:01:47.107:1107) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:48.108:1108) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1509 auid=user uid=user gid=user tty=pts0 comm=tar exe=/usr/bin/tar key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:48.108:1108) : argc=1 a0=/usr/bin/tar
+type=CWD msg=audit(12/22/2026 09:01:48.108:1108) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:49.109:1109) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1510 auid=user uid=user gid=user tty=pts0 comm=gzip exe=/usr/bin/gzip key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:49.109:1109) : argc=1 a0=/usr/bin/gzip
+type=CWD msg=audit(12/22/2026 09:01:49.109:1109) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:50.110:1110) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1511 auid=user uid=user gid=user tty=pts0 comm=find exe=/usr/bin/find key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:50.110:1110) : argc=1 a0=/usr/bin/find
+type=CWD msg=audit(12/22/2026 09:01:50.110:1110) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:51.111:1111) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1512 auid=user uid=user gid=user tty=pts0 comm=rm exe=/usr/bin/rm key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:51.111:1111) : argc=1 a0=/usr/bin/rm
+type=CWD msg=audit(12/22/2026 09:01:51.111:1111) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:52.112:1112) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1513 auid=user uid=user gid=user tty=pts0 comm=sed exe=/usr/bin/sed key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:52.112:1112) : argc=1 a0=/usr/bin/sed
+type=CWD msg=audit(12/22/2026 09:01:52.112:1112) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:53.113:1113) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1514 auid=user uid=user gid=user tty=pts0 comm=python3 exe=/usr/bin/python3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:53.113:1113) : argc=1 a0=/usr/bin/python3
+type=CWD msg=audit(12/22/2026 09:01:53.113:1113) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:54.114:1114) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1515 auid=user uid=user gid=user tty=pts0 comm=python3 exe=/usr/bin/python3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:54.114:1114) : argc=1 a0=/usr/bin/python3
+type=CWD msg=audit(12/22/2026 09:01:54.114:1114) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:55.115:1115) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1516 auid=user uid=user gid=user tty=pts0 comm=grep exe=/usr/bin/grep key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:55.115:1115) : argc=1 a0=/usr/bin/grep
+type=CWD msg=audit(12/22/2026 09:01:55.115:1115) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:56.116:1116) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1517 auid=user uid=user gid=user tty=pts0 comm=tar exe=/usr/bin/tar key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:56.116:1116) : argc=1 a0=/usr/bin/tar
+type=CWD msg=audit(12/22/2026 09:01:56.116:1116) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:57.117:1117) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1518 auid=user uid=user gid=user tty=pts0 comm=git exe=/usr/bin/git key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:57.117:1117) : argc=1 a0=/usr/bin/git
+type=CWD msg=audit(12/22/2026 09:01:57.117:1117) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:58.118:1118) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1519 auid=user uid=user gid=user tty=pts0 comm=less exe=/usr/bin/less key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:58.118:1118) : argc=1 a0=/usr/bin/less
+type=CWD msg=audit(12/22/2026 09:01:58.118:1118) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:01:59.119:1119) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1520 auid=user uid=user gid=user tty=pts0 comm=cat exe=/usr/bin/cat key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:01:59.119:1119) : argc=1 a0=/usr/bin/cat
+type=CWD msg=audit(12/22/2026 09:01:59.119:1119) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:00.120:1120) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1 pid=1521 auid=user uid=user gid=user tty=pts0 comm=make exe=/usr/bin/make key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:00.120:1120) : argc=1 a0=/usr/bin/make
+type=CWD msg=audit(12/22/2026 09:02:00.120:1120) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:01.121:1121) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1521 pid=1522 auid=user uid=user gid=user tty=pts0 comm=gcc exe=/usr/bin/gcc key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:01.121:1121) : argc=1 a0=/usr/bin/gcc
+type=CWD msg=audit(12/22/2026 09:02:01.121:1121) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:02.122:1122) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1523 auid=user uid=user gid=user tty=pts0 comm=mkdir exe=/usr/bin/mkdir key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:02.122:1122) : argc=1 a0=/usr/bin/mkdir
+type=CWD msg=audit(12/22/2026 09:02:02.122:1122) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:03.123:1123) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1524 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:03.123:1123) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:02:03.123:1123) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:04.124:1124) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1525 auid=user uid=user gid=user tty=pts0 comm=git exe=/usr/bin/git key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:04.124:1124) : argc=1 a0=/usr/bin/git
+type=CWD msg=audit(12/22/2026 09:02:04.124:1124) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:05.125:1125) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1526 pid=1526 auid=user uid=user gid=user tty=pts0 comm=python3 exe=/usr/bin/python3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:05.125:1125) : argc=1 a0=/usr/bin/python3
+type=CWD msg=audit(12/22/2026 09:02:05.125:1125) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:06.126:1126) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1525 pid=1527 auid=user uid=user gid=user tty=pts0 comm=git-status exe=/usr/lib/git-core/git-status key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:06.126:1126) : argc=1 a0=/usr/lib/git-core/git-status
+type=CWD msg=audit(12/22/2026 09:02:06.126:1126) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:07.127:1127) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1528 auid=user uid=user gid=user tty=pts0 comm=vim exe=/usr/bin/vim key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:07.127:1127) : argc=1 a0=/usr/bin/vim
+type=CWD msg=audit(12/22/2026 09:02:07.127:1127) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:08.128:1128) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1529 auid=user uid=user gid=user tty=pts0 comm=git exe=/usr/bin/git key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:08.128:1128) : argc=1 a0=/usr/bin/git
+type=CWD msg=audit(12/22/2026 09:02:08.128:1128) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:09.129:1129) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1530 auid=user uid=user gid=user tty=pts0 comm=git exe=/usr/bin/git key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:09.129:1129) : argc=1 a0=/usr/bin/git
+type=CWD msg=audit(12/22/2026 09:02:09.129:1129) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:10.130:1130) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1526 pid=1531 auid=user uid=user gid=user tty=pts0 comm=pip3 exe=/usr/bin/pip3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:10.130:1130) : argc=1 a0=/usr/bin/pip3
+type=CWD msg=audit(12/22/2026 09:02:10.130:1130) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:11.131:1131) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1532 auid=user uid=user gid=user tty=pts0 comm=sed exe=/usr/bin/sed key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:11.131:1131) : argc=1 a0=/usr/bin/sed
+type=CWD msg=audit(12/22/2026 09:02:11.131:1131) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:12.132:1132) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1533 auid=user uid=user gid=user tty=pts0 comm=grep exe=/usr/bin/grep key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:12.132:1132) : argc=1 a0=/usr/bin/grep
+type=CWD msg=audit(12/22/2026 09:02:12.132:1132) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:13.133:1133) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1534 auid=user uid=user gid=user tty=pts0 comm=python3 exe=/usr/bin/python3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:13.133:1133) : argc=1 a0=/usr/bin/python3
+type=CWD msg=audit(12/22/2026 09:02:13.133:1133) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:14.134:1134) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1535 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:14.134:1134) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:02:14.134:1134) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:15.135:1135) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1530 pid=1536 auid=user uid=user gid=user tty=pts0 comm=git-status exe=/usr/lib/git-core/git-status key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:15.135:1135) : argc=1 a0=/usr/lib/git-core/git-status
+type=CWD msg=audit(12/22/2026 09:02:15.135:1135) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:16.136:1136) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1530 pid=1537 auid=user uid=user gid=user tty=pts0 comm=git-remote-https exe=/usr/lib/git-core/git-remote-https key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:16.136:1136) : argc=1 a0=/usr/lib/git-core/git-remote-https
+type=CWD msg=audit(12/22/2026 09:02:16.136:1136) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:17.137:1137) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1538 auid=user uid=user gid=user tty=pts0 comm=cat exe=/usr/bin/cat key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:17.137:1137) : argc=1 a0=/usr/bin/cat
+type=CWD msg=audit(12/22/2026 09:02:17.137:1137) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:18.138:1138) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1539 auid=user uid=user gid=user tty=pts0 comm=cat exe=/usr/bin/cat key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:18.138:1138) : argc=1 a0=/usr/bin/cat
+type=CWD msg=audit(12/22/2026 09:02:18.138:1138) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:19.139:1139) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1540 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:19.139:1139) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:02:19.139:1139) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:20.140:1140) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1521 pid=1541 auid=user uid=user gid=user tty=pts0 comm=gcc exe=/usr/bin/gcc key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:20.140:1140) : argc=1 a0=/usr/bin/gcc
+type=CWD msg=audit(12/22/2026 09:02:20.140:1140) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:21.141:1141) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1542 auid=user uid=user gid=user tty=pts0 comm=rm exe=/usr/bin/rm key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:21.141:1141) : argc=1 a0=/usr/bin/rm
+type=CWD msg=audit(12/22/2026 09:02:21.141:1141) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:22.142:1142) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1543 pid=1543 auid=user uid=user gid=user tty=pts0 comm=python3 exe=/usr/bin/python3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:22.142:1142) : argc=1 a0=/usr/bin/python3
+type=CWD msg=audit(12/22/2026 09:02:22.142:1142) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:23.143:1143) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1544 auid=user uid=user gid=user tty=pts0 comm=make exe=/usr/bin/make key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:23.143:1143) : argc=1 a0=/usr/bin/make
+type=CWD msg=audit(12/22/2026 09:02:23.143:1143) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:24.144:1144) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1545 auid=user uid=user gid=user tty=pts0 comm=python3 exe=/usr/bin/python3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:24.144:1144) : argc=1 a0=/usr/bin/python3
+type=CWD msg=audit(12/22/2026 09:02:24.144:1144) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:25.145:1145) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1530 pid=1546 auid=user uid=user gid=user tty=pts0 comm=git-commit exe=/usr/lib/git-core/git-commit key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:25.145:1145) : argc=1 a0=/usr/lib/git-core/git-commit
+type=CWD msg=audit(12/22/2026 09:02:25.145:1145) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:26.146:1146) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1547 auid=user uid=user gid=user tty=pts0 comm=less exe=/usr/bin/less key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:26.146:1146) : argc=1 a0=/usr/bin/less
+type=CWD msg=audit(12/22/2026 09:02:26.146:1146) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:27.147:1147) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1548 auid=user uid=user gid=user tty=pts0 comm=wget exe=/usr/bin/wget key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:27.147:1147) : argc=1 a0=/usr/bin/wget
+type=CWD msg=audit(12/22/2026 09:02:27.147:1147) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:28.148:1148) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1549 auid=user uid=user gid=user tty=pts0 comm=ps exe=/usr/bin/ps key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:28.148:1148) : argc=1 a0=/usr/bin/ps
+type=CWD msg=audit(12/22/2026 09:02:28.148:1148) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:29.149:1149) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1550 auid=user uid=user gid=user tty=pts0 comm=tar exe=/usr/bin/tar key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:29.149:1149) : argc=1 a0=/usr/bin/tar
+type=CWD msg=audit(12/22/2026 09:02:29.149:1149) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:30.150:1150) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1551 auid=user uid=user gid=user tty=pts0 comm=cat exe=/usr/bin/cat key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:30.150:1150) : argc=1 a0=/usr/bin/cat
+type=CWD msg=audit(12/22/2026 09:02:30.150:1150) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:31.151:1151) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1552 auid=user uid=user gid=user tty=pts0 comm=df exe=/usr/bin/df key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:31.151:1151) : argc=1 a0=/usr/bin/df
+type=CWD msg=audit(12/22/2026 09:02:31.151:1151) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:32.152:1152) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1530 pid=1553 auid=user uid=user gid=user tty=pts0 comm=git-diff exe=/usr/lib/git-core/git-diff key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:32.152:1152) : argc=1 a0=/usr/lib/git-core/git-diff
+type=CWD msg=audit(12/22/2026 09:02:32.152:1152) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:33.153:1153) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1554 auid=user uid=user gid=user tty=pts0 comm=less exe=/usr/bin/less key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:33.153:1153) : argc=1 a0=/usr/bin/less
+type=CWD msg=audit(12/22/2026 09:02:33.153:1153) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:34.154:1154) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1555 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:34.154:1154) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:02:34.154:1154) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:35.155:1155) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1556 auid=user uid=user gid=user tty=pts0 comm=git exe=/usr/bin/git key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:35.155:1155) : argc=1 a0=/usr/bin/git
+type=CWD msg=audit(12/22/2026 09:02:35.155:1155) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:36.156:1156) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1557 auid=user uid=user gid=user tty=pts0 comm=make exe=/usr/bin/make key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:36.156:1156) : argc=1 a0=/usr/bin/make
+type=CWD msg=audit(12/22/2026 09:02:36.156:1156) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:37.157:1157) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1558 auid=user uid=user gid=user tty=pts0 comm=curl exe=/usr/bin/curl key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:37.157:1157) : argc=1 a0=/usr/bin/curl
+type=CWD msg=audit(12/22/2026 09:02:37.157:1157) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:38.158:1158) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1559 auid=user uid=user gid=user tty=pts0 comm=cat exe=/usr/bin/cat key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:38.158:1158) : argc=1 a0=/usr/bin/cat
+type=CWD msg=audit(12/22/2026 09:02:38.158:1158) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:39.159:1159) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1560 auid=user uid=user gid=user tty=pts0 comm=grep exe=/usr/bin/grep key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:39.159:1159) : argc=1 a0=/usr/bin/grep
+type=CWD msg=audit(12/22/2026 09:02:39.159:1159) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:40.160:1160) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1561 auid=user uid=user gid=user tty=pts0 comm=ps exe=/usr/bin/ps key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:40.160:1160) : argc=1 a0=/usr/bin/ps
+type=CWD msg=audit(12/22/2026 09:02:40.160:1160) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:41.161:1161) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1562 auid=user uid=user gid=user tty=pts0 comm=python3 exe=/usr/bin/python3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:41.161:1161) : argc=1 a0=/usr/bin/python3
+type=CWD msg=audit(12/22/2026 09:02:41.161:1161) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:42.162:1162) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1563 auid=user uid=user gid=user tty=pts0 comm=cat exe=/usr/bin/cat key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:42.162:1162) : argc=1 a0=/usr/bin/cat
+type=CWD msg=audit(12/22/2026 09:02:42.162:1162) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:43.163:1163) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1564 auid=user uid=user gid=user tty=pts0 comm=sed exe=/usr/bin/sed key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:43.163:1163) : argc=1 a0=/usr/bin/sed
+type=CWD msg=audit(12/22/2026 09:02:43.163:1163) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:44.164:1164) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1565 auid=user uid=user gid=user tty=pts0 comm=mkdir exe=/usr/bin/mkdir key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:44.164:1164) : argc=1 a0=/usr/bin/mkdir
+type=CWD msg=audit(12/22/2026 09:02:44.164:1164) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:45.165:1165) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1446 pid=1566 auid=user uid=user gid=user tty=pts0 comm=node exe=/usr/bin/node key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:45.165:1165) : argc=1 a0=/usr/bin/node
+type=CWD msg=audit(12/22/2026 09:02:45.165:1165) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:46.166:1166) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1567 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:46.166:1166) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:02:46.166:1166) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:47.167:1167) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1568 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:47.167:1167) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:02:47.167:1167) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:48.168:1168) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1446 pid=1569 auid=user uid=user gid=user tty=pts0 comm=node exe=/usr/bin/node key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:48.168:1168) : argc=1 a0=/usr/bin/node
+type=CWD msg=audit(12/22/2026 09:02:48.168:1168) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:49.169:1169) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1541 pid=1570 auid=user uid=user gid=user tty=pts0 comm=ld exe=/usr/bin/ld key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:49.169:1169) : argc=1 a0=/usr/bin/ld
+type=CWD msg=audit(12/22/2026 09:02:49.169:1169) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:50.170:1170) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1571 auid=user uid=user gid=user tty=pts0 comm=curl exe=/usr/bin/curl key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:50.170:1170) : argc=1 a0=/usr/bin/curl
+type=CWD msg=audit(12/22/2026 09:02:50.170:1170) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:51.171:1171) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1572 pid=1572 auid=user uid=user gid=user tty=pts0 comm=python3 exe=/usr/bin/python3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:51.171:1171) : argc=1 a0=/usr/bin/python3
+type=CWD msg=audit(12/22/2026 09:02:51.171:1171) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:52.172:1172) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1573 auid=user uid=user gid=user tty=pts0 comm=curl exe=/usr/bin/curl key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:52.172:1172) : argc=1 a0=/usr/bin/curl
+type=CWD msg=audit(12/22/2026 09:02:52.172:1172) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:53.173:1173) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1473 pid=1574 auid=user uid=user gid=user tty=pts0 comm=cat exe=/usr/bin/cat key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:53.173:1173) : argc=1 a0=/usr/bin/cat
+type=CWD msg=audit(12/22/2026 09:02:53.173:1173) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:54.174:1174) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1446 pid=1575 auid=user uid=user gid=user tty=pts0 comm=bash exe=/usr/bin/bash key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:54.174:1174) : argc=1 a0=/usr/bin/bash
+type=CWD msg=audit(12/22/2026 09:02:54.174:1174) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:55.175:1175) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1576 auid=user uid=user gid=user tty=pts0 comm=cat exe=/usr/bin/cat key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:55.175:1175) : argc=1 a0=/usr/bin/cat
+type=CWD msg=audit(12/22/2026 09:02:55.175:1175) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:56.176:1176) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1577 auid=user uid=user gid=user tty=pts0 comm=ssh exe=/usr/bin/ssh key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:56.176:1176) : argc=1 a0=/usr/bin/ssh
+type=CWD msg=audit(12/22/2026 09:02:56.176:1176) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:57.177:1177) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1541 pid=1578 auid=user uid=user gid=user tty=pts0 comm=cc1 exe=/usr/lib/gcc/x86_64-linux-gnu/13/cc1 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:57.177:1177) : argc=1 a0=/usr/lib/gcc/x86_64-linux-gnu/13/cc1
+type=CWD msg=audit(12/22/2026 09:02:57.177:1177) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:58.178:1178) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1579 auid=user uid=user gid=user tty=pts0 comm=git exe=/usr/bin/git key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:58.178:1178) : argc=1 a0=/usr/bin/git
+type=CWD msg=audit(12/22/2026 09:02:58.178:1178) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:02:59.179:1179) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1580 pid=1580 auid=user uid=user gid=user tty=pts0 comm=python3 exe=/usr/bin/python3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:02:59.179:1179) : argc=1 a0=/usr/bin/python3
+type=CWD msg=audit(12/22/2026 09:02:59.179:1179) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:00.180:1180) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1579 pid=1581 auid=user uid=user gid=user tty=pts0 comm=git-log exe=/usr/lib/git-core/git-log key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:00.180:1180) : argc=1 a0=/usr/lib/git-core/git-log
+type=CWD msg=audit(12/22/2026 09:03:00.180:1180) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:01.181:1181) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1582 auid=user uid=user gid=user tty=pts0 comm=cp exe=/usr/bin/cp key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:01.181:1181) : argc=1 a0=/usr/bin/cp
+type=CWD msg=audit(12/22/2026 09:03:01.181:1181) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:02.182:1182) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1583 auid=user uid=user gid=user tty=pts0 comm=git exe=/usr/bin/git key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:02.182:1182) : argc=1 a0=/usr/bin/git
+type=CWD msg=audit(12/22/2026 09:03:02.182:1182) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:03.183:1183) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1584 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:03.183:1183) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:03:03.183:1183) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:04.184:1184) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1585 auid=user uid=user gid=user tty=pts0 comm=grep exe=/usr/bin/grep key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:04.184:1184) : argc=1 a0=/usr/bin/grep
+type=CWD msg=audit(12/22/2026 09:03:04.184:1184) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:05.185:1185) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1586 auid=user uid=user gid=user tty=pts0 comm=df exe=/usr/bin/df key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:05.185:1185) : argc=1 a0=/usr/bin/df
+type=CWD msg=audit(12/22/2026 09:03:05.185:1185) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:06.186:1186) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1587 auid=user uid=user gid=user tty=pts0 comm=apt exe=/usr/bin/apt key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:06.186:1186) : argc=1 a0=/usr/bin/apt
+type=CWD msg=audit(12/22/2026 09:03:06.186:1186) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:07.187:1187) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1588 auid=user uid=user gid=user tty=pts0 comm=apt exe=/usr/bin/apt key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:07.187:1187) : argc=1 a0=/usr/bin/apt
+type=CWD msg=audit(12/22/2026 09:03:07.187:1187) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:08.188:1188) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1588 pid=1589 auid=user uid=user gid=user tty=pts0 comm=http exe=/usr/lib/apt/methods/http key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:08.188:1188) : argc=1 a0=/usr/lib/apt/methods/http
+type=CWD msg=audit(12/22/2026 09:03:08.188:1188) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:09.189:1189) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1588 pid=1590 auid=user uid=user gid=user tty=pts0 comm=http exe=/usr/lib/apt/methods/http key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:09.189:1189) : argc=1 a0=/usr/lib/apt/methods/http
+type=CWD msg=audit(12/22/2026 09:03:09.189:1189) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:10.190:1190) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1588 pid=1591 auid=user uid=user gid=user tty=pts0 comm=http exe=/usr/lib/apt/methods/http key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:10.190:1190) : argc=1 a0=/usr/lib/apt/methods/http
+type=CWD msg=audit(12/22/2026 09:03:10.190:1190) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:11.191:1191) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1588 pid=1592 auid=user uid=user gid=user tty=pts0 comm=http exe=/usr/lib/apt/methods/http key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:11.191:1191) : argc=1 a0=/usr/lib/apt/methods/http
+type=CWD msg=audit(12/22/2026 09:03:11.191:1191) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:12.192:1192) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1588 pid=1593 auid=user uid=user gid=user tty=pts0 comm=dpkg exe=/usr/bin/dpkg key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:12.192:1192) : argc=1 a0=/usr/bin/dpkg
+type=CWD msg=audit(12/22/2026 09:03:12.192:1192) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:13.193:1193) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1588 pid=1594 auid=user uid=user gid=user tty=pts0 comm=dpkg exe=/usr/bin/dpkg key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:13.193:1193) : argc=1 a0=/usr/bin/dpkg
+type=CWD msg=audit(12/22/2026 09:03:13.193:1193) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:14.194:1194) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1588 pid=1595 auid=user uid=user gid=user tty=pts0 comm=dpkg exe=/usr/bin/dpkg key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:14.194:1194) : argc=1 a0=/usr/bin/dpkg
+type=CWD msg=audit(12/22/2026 09:03:14.194:1194) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:15.195:1195) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1588 pid=1596 auid=user uid=user gid=user tty=pts0 comm=dpkg exe=/usr/bin/dpkg key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:15.195:1195) : argc=1 a0=/usr/bin/dpkg
+type=CWD msg=audit(12/22/2026 09:03:15.195:1195) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:16.196:1196) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1596 pid=1597 auid=user uid=user gid=user tty=pts0 comm=ldconfig exe=/usr/bin/ldconfig key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:16.196:1196) : argc=1 a0=/usr/bin/ldconfig
+type=CWD msg=audit(12/22/2026 09:03:16.196:1196) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:17.197:1197) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1596 pid=1598 auid=user uid=user gid=user tty=pts0 comm=ldconfig exe=/usr/bin/ldconfig key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:17.197:1197) : argc=1 a0=/usr/bin/ldconfig
+type=CWD msg=audit(12/22/2026 09:03:17.197:1197) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:18.198:1198) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1596 pid=1599 auid=user uid=user gid=user tty=pts0 comm=systemctl exe=/usr/bin/systemctl key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:18.198:1198) : argc=1 a0=/usr/bin/systemctl
+type=CWD msg=audit(12/22/2026 09:03:18.198:1198) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:19.199:1199) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1596 pid=1600 auid=user uid=user gid=user tty=pts0 comm=systemctl exe=/usr/bin/systemctl key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:19.199:1199) : argc=1 a0=/usr/bin/systemctl
+type=CWD msg=audit(12/22/2026 09:03:19.199:1199) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:20.200:1200) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1583 pid=1601 auid=user uid=user gid=user tty=pts0 comm=git-status exe=/usr/lib/git-core/git-status key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:20.200:1200) : argc=1 a0=/usr/lib/git-core/git-status
+type=CWD msg=audit(12/22/2026 09:03:20.200:1200) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:21.201:1201) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1557 pid=1602 auid=user uid=user gid=user tty=pts0 comm=gcc exe=/usr/bin/gcc key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:21.201:1201) : argc=1 a0=/usr/bin/gcc
+type=CWD msg=audit(12/22/2026 09:03:21.201:1201) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:22.202:1202) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1583 pid=1603 auid=user uid=user gid=user tty=pts0 comm=git-diff exe=/usr/lib/git-core/git-diff key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:22.202:1202) : argc=1 a0=/usr/lib/git-core/git-diff
+type=CWD msg=audit(12/22/2026 09:03:22.202:1202) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:23.203:1203) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1604 auid=user uid=user gid=user tty=pts0 comm=gzip exe=/usr/bin/gzip key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:23.203:1203) : argc=1 a0=/usr/bin/gzip
+type=CWD msg=audit(12/22/2026 09:03:23.203:1203) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:24.204:1204) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1605 auid=user uid=user gid=user tty=pts0 comm=rm exe=/usr/bin/rm key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:24.204:1204) : argc=1 a0=/usr/bin/rm
+type=CWD msg=audit(12/22/2026 09:03:24.204:1204) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:25.205:1205) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1602 pid=1606 auid=user uid=user gid=user tty=pts0 comm=cc1 exe=/usr/lib/gcc/x86_64-linux-gnu/13/cc1 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:25.205:1205) : argc=1 a0=/usr/lib/gcc/x86_64-linux-gnu/13/cc1
+type=CWD msg=audit(12/22/2026 09:03:25.205:1205) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:26.206:1206) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1607 auid=user uid=user gid=user tty=pts0 comm=sed exe=/usr/bin/sed key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:26.206:1206) : argc=1 a0=/usr/bin/sed
+type=CWD msg=audit(12/22/2026 09:03:26.206:1206) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:27.207:1207) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1608 auid=user uid=user gid=user tty=pts0 comm=wget exe=/usr/bin/wget key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:27.207:1207) : argc=1 a0=/usr/bin/wget
+type=CWD msg=audit(12/22/2026 09:03:27.207:1207) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:28.208:1208) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1609 auid=user uid=user gid=user tty=pts0 comm=python3 exe=/usr/bin/python3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:28.208:1208) : argc=1 a0=/usr/bin/python3
+type=CWD msg=audit(12/22/2026 09:03:28.208:1208) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:29.209:1209) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1610 auid=user uid=user gid=user tty=pts0 comm=du exe=/usr/bin/du key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:29.209:1209) : argc=1 a0=/usr/bin/du
+type=CWD msg=audit(12/22/2026 09:03:29.209:1209) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:30.210:1210) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1611 auid=user uid=user gid=user tty=pts0 comm=git exe=/usr/bin/git key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:30.210:1210) : argc=1 a0=/usr/bin/git
+type=CWD msg=audit(12/22/2026 09:03:30.210:1210) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:31.211:1211) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1612 auid=user uid=user gid=user tty=pts0 comm=rm exe=/usr/bin/rm key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:31.211:1211) : argc=1 a0=/usr/bin/rm
+type=CWD msg=audit(12/22/2026 09:03:31.211:1211) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:32.212:1212) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1446 pid=1613 auid=user uid=user gid=user tty=pts0 comm=node exe=/usr/bin/node key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:32.212:1212) : argc=1 a0=/usr/bin/node
+type=CWD msg=audit(12/22/2026 09:03:32.212:1212) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:33.213:1213) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1614 auid=user uid=user gid=user tty=pts0 comm=make exe=/usr/bin/make key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:33.213:1213) : argc=1 a0=/usr/bin/make
+type=CWD msg=audit(12/22/2026 09:03:33.213:1213) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:34.214:1214) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1615 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:34.214:1214) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:03:34.214:1214) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:35.215:1215) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1616 auid=user uid=user gid=user tty=pts0 comm=cat exe=/usr/bin/cat key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:35.215:1215) : argc=1 a0=/usr/bin/cat
+type=CWD msg=audit(12/22/2026 09:03:35.215:1215) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:36.216:1216) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1617 auid=user uid=user gid=user tty=pts0 comm=sed exe=/usr/bin/sed key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:36.216:1216) : argc=1 a0=/usr/bin/sed
+type=CWD msg=audit(12/22/2026 09:03:36.216:1216) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:37.217:1217) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1618 auid=user uid=user gid=user tty=pts0 comm=cat exe=/usr/bin/cat key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:37.217:1217) : argc=1 a0=/usr/bin/cat
+type=CWD msg=audit(12/22/2026 09:03:37.217:1217) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:38.218:1218) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1619 auid=user uid=user gid=user tty=pts0 comm=cat exe=/usr/bin/cat key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:38.218:1218) : argc=1 a0=/usr/bin/cat
+type=CWD msg=audit(12/22/2026 09:03:38.218:1218) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:39.219:1219) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1620 auid=user uid=user gid=user tty=pts0 comm=python3 exe=/usr/bin/python3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:39.219:1219) : argc=1 a0=/usr/bin/python3
+type=CWD msg=audit(12/22/2026 09:03:39.219:1219) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:40.220:1220) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1614 pid=1621 auid=user uid=user gid=user tty=pts0 comm=gcc exe=/usr/bin/gcc key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:40.220:1220) : argc=1 a0=/usr/bin/gcc
+type=CWD msg=audit(12/22/2026 09:03:40.220:1220) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:41.221:1221) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1622 auid=user uid=user gid=user tty=pts0 comm=du exe=/usr/bin/du key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:41.221:1221) : argc=1 a0=/usr/bin/du
+type=CWD msg=audit(12/22/2026 09:03:41.221:1221) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:42.222:1222) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1623 auid=user uid=user gid=user tty=pts0 comm=ps exe=/usr/bin/ps key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:42.222:1222) : argc=1 a0=/usr/bin/ps
+type=CWD msg=audit(12/22/2026 09:03:42.222:1222) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:43.223:1223) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1624 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:43.223:1223) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:03:43.223:1223) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:44.224:1224) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1625 auid=user uid=user gid=user tty=pts0 comm=du exe=/usr/bin/du key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:44.224:1224) : argc=1 a0=/usr/bin/du
+type=CWD msg=audit(12/22/2026 09:03:44.224:1224) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:45.225:1225) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1626 auid=user uid=user gid=user tty=pts0 comm=find exe=/usr/bin/find key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:45.225:1225) : argc=1 a0=/usr/bin/find
+type=CWD msg=audit(12/22/2026 09:03:45.225:1225) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:46.226:1226) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1627 pid=1627 auid=user uid=user gid=user tty=pts0 comm=python3 exe=/usr/bin/python3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:46.226:1226) : argc=1 a0=/usr/bin/python3
+type=CWD msg=audit(12/22/2026 09:03:46.226:1226) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:47.227:1227) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1628 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:47.227:1227) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:03:47.227:1227) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:48.228:1228) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1629 auid=user uid=user gid=user tty=pts0 comm=vim exe=/usr/bin/vim key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:48.228:1228) : argc=1 a0=/usr/bin/vim
+type=CWD msg=audit(12/22/2026 09:03:48.228:1228) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:49.229:1229) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1621 pid=1630 auid=user uid=user gid=user tty=pts0 comm=ld exe=/usr/bin/ld key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:49.229:1229) : argc=1 a0=/usr/bin/ld
+type=CWD msg=audit(12/22/2026 09:03:49.229:1229) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:50.230:1230) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1631 auid=user uid=user gid=user tty=pts0 comm=gzip exe=/usr/bin/gzip key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:50.230:1230) : argc=1 a0=/usr/bin/gzip
+type=CWD msg=audit(12/22/2026 09:03:50.230:1230) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:51.231:1231) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1632 auid=user uid=user gid=user tty=pts0 comm=mv exe=/usr/bin/mv key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:51.231:1231) : argc=1 a0=/usr/bin/mv
+type=CWD msg=audit(12/22/2026 09:03:51.231:1231) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:52.232:1232) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1633 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:52.232:1232) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:03:52.232:1232) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:53.233:1233) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1634 auid=user uid=user gid=user tty=pts0 comm=grep exe=/usr/bin/grep key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:53.233:1233) : argc=1 a0=/usr/bin/grep
+type=CWD msg=audit(12/22/2026 09:03:53.233:1233) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:54.234:1234) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1635 auid=user uid=user gid=user tty=pts0 comm=grep exe=/usr/bin/grep key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:54.234:1234) : argc=1 a0=/usr/bin/grep
+type=CWD msg=audit(12/22/2026 09:03:54.234:1234) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:55.235:1235) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1636 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:55.235:1235) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:03:55.235:1235) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:56.236:1236) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1637 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:56.236:1236) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:03:56.236:1236) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:57.237:1237) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1611 pid=1638 auid=user uid=user gid=user tty=pts0 comm=git-log exe=/usr/lib/git-core/git-log key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:57.237:1237) : argc=1 a0=/usr/lib/git-core/git-log
+type=CWD msg=audit(12/22/2026 09:03:57.237:1237) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:58.238:1238) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1639 auid=user uid=user gid=user tty=pts0 comm=less exe=/usr/bin/less key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:58.238:1238) : argc=1 a0=/usr/bin/less
+type=CWD msg=audit(12/22/2026 09:03:58.238:1238) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:03:59.239:1239) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1640 auid=user uid=user gid=user tty=pts0 comm=head exe=/usr/bin/head key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:03:59.239:1239) : argc=1 a0=/usr/bin/head
+type=CWD msg=audit(12/22/2026 09:03:59.239:1239) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:00.240:1240) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1611 pid=1641 auid=user uid=user gid=user tty=pts0 comm=git-log exe=/usr/lib/git-core/git-log key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:00.240:1240) : argc=1 a0=/usr/lib/git-core/git-log
+type=CWD msg=audit(12/22/2026 09:04:00.240:1240) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:01.241:1241) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1642 auid=user uid=user gid=user tty=pts0 comm=less exe=/usr/bin/less key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:01.241:1241) : argc=1 a0=/usr/bin/less
+type=CWD msg=audit(12/22/2026 09:04:01.241:1241) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:02.242:1242) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1643 auid=user uid=user gid=user tty=pts0 comm=cat exe=/usr/bin/cat key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:02.242:1242) : argc=1 a0=/usr/bin/cat
+type=CWD msg=audit(12/22/2026 09:04:02.242:1242) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:03.243:1243) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1611 pid=1644 auid=user uid=user gid=user tty=pts0 comm=git-status exe=/usr/lib/git-core/git-status key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:03.243:1243) : argc=1 a0=/usr/lib/git-core/git-status
+type=CWD msg=audit(12/22/2026 09:04:03.243:1243) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:04.244:1244) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1645 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:04.244:1244) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:04:04.244:1244) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:05.245:1245) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1646 pid=1646 auid=user uid=user gid=user tty=pts0 comm=python3 exe=/usr/bin/python3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:05.245:1245) : argc=1 a0=/usr/bin/python3
+type=CWD msg=audit(12/22/2026 09:04:05.245:1245) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:06.246:1246) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1575 pid=1647 auid=user uid=user gid=user tty=pts0 comm=head exe=/usr/bin/head key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:06.246:1246) : argc=1 a0=/usr/bin/head
+type=CWD msg=audit(12/22/2026 09:04:06.246:1246) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:07.247:1247) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1446 pid=1648 auid=user uid=user gid=user tty=pts0 comm=bash exe=/usr/bin/bash key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:07.247:1247) : argc=1 a0=/usr/bin/bash
+type=CWD msg=audit(12/22/2026 09:04:07.247:1247) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:08.248:1248) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1649 auid=user uid=user gid=user tty=pts0 comm=sed exe=/usr/bin/sed key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:08.248:1248) : argc=1 a0=/usr/bin/sed
+type=CWD msg=audit(12/22/2026 09:04:08.248:1248) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:09.249:1249) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1650 auid=user uid=user gid=user tty=pts0 comm=ps exe=/usr/bin/ps key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:09.249:1249) : argc=1 a0=/usr/bin/ps
+type=CWD msg=audit(12/22/2026 09:04:09.249:1249) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:10.250:1250) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1651 auid=user uid=user gid=user tty=pts0 comm=find exe=/usr/bin/find key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:10.250:1250) : argc=1 a0=/usr/bin/find
+type=CWD msg=audit(12/22/2026 09:04:10.250:1250) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:11.251:1251) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1652 auid=user uid=user gid=user tty=pts0 comm=python3 exe=/usr/bin/python3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:11.251:1251) : argc=1 a0=/usr/bin/python3
+type=CWD msg=audit(12/22/2026 09:04:11.251:1251) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:12.252:1252) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1653 auid=user uid=user gid=user tty=pts0 comm=git exe=/usr/bin/git key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:12.252:1252) : argc=1 a0=/usr/bin/git
+type=CWD msg=audit(12/22/2026 09:04:12.252:1252) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:13.253:1253) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1654 auid=user uid=user gid=user tty=pts0 comm=vim exe=/usr/bin/vim key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:13.253:1253) : argc=1 a0=/usr/bin/vim
+type=CWD msg=audit(12/22/2026 09:04:13.253:1253) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:14.254:1254) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1655 auid=user uid=user gid=user tty=pts0 comm=head exe=/usr/bin/head key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:14.254:1254) : argc=1 a0=/usr/bin/head
+type=CWD msg=audit(12/22/2026 09:04:14.254:1254) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:15.255:1255) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1621 pid=1656 auid=user uid=user gid=user tty=pts0 comm=ld exe=/usr/bin/ld key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:15.255:1255) : argc=1 a0=/usr/bin/ld
+type=CWD msg=audit(12/22/2026 09:04:15.255:1255) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:16.256:1256) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1657 auid=user uid=user gid=user tty=pts0 comm=cp exe=/usr/bin/cp key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:16.256:1256) : argc=1 a0=/usr/bin/cp
+type=CWD msg=audit(12/22/2026 09:04:16.256:1256) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:17.257:1257) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1658 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:17.257:1257) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:04:17.257:1257) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:18.258:1258) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1653 pid=1659 auid=user uid=user gid=user tty=pts0 comm=git-remote-https exe=/usr/lib/git-core/git-remote-https key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:18.258:1258) : argc=1 a0=/usr/lib/git-core/git-remote-https
+type=CWD msg=audit(12/22/2026 09:04:18.258:1258) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:19.259:1259) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1660 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:19.259:1259) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:04:19.259:1259) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:20.260:1260) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1661 auid=user uid=user gid=user tty=pts0 comm=git exe=/usr/bin/git key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:20.260:1260) : argc=1 a0=/usr/bin/git
+type=CWD msg=audit(12/22/2026 09:04:20.260:1260) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:21.261:1261) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1662 auid=user uid=user gid=user tty=pts0 comm=head exe=/usr/bin/head key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:21.261:1261) : argc=1 a0=/usr/bin/head
+type=CWD msg=audit(12/22/2026 09:04:21.261:1261) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:22.262:1262) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1661 pid=1663 auid=user uid=user gid=user tty=pts0 comm=git-commit exe=/usr/lib/git-core/git-commit key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:22.262:1262) : argc=1 a0=/usr/lib/git-core/git-commit
+type=CWD msg=audit(12/22/2026 09:04:22.262:1262) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:23.263:1263) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1664 auid=user uid=user gid=user tty=pts0 comm=sed exe=/usr/bin/sed key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:23.263:1263) : argc=1 a0=/usr/bin/sed
+type=CWD msg=audit(12/22/2026 09:04:23.263:1263) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:24.264:1264) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1665 auid=user uid=user gid=user tty=pts0 comm=git exe=/usr/bin/git key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:24.264:1264) : argc=1 a0=/usr/bin/git
+type=CWD msg=audit(12/22/2026 09:04:24.264:1264) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:25.265:1265) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1666 auid=user uid=user gid=user tty=pts0 comm=grep exe=/usr/bin/grep key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:25.265:1265) : argc=1 a0=/usr/bin/grep
+type=CWD msg=audit(12/22/2026 09:04:25.265:1265) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:26.266:1266) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1665 pid=1667 auid=user uid=user gid=user tty=pts0 comm=git-diff exe=/usr/lib/git-core/git-diff key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:26.266:1266) : argc=1 a0=/usr/lib/git-core/git-diff
+type=CWD msg=audit(12/22/2026 09:04:26.266:1266) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:27.267:1267) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1668 auid=user uid=user gid=user tty=pts0 comm=mkdir exe=/usr/bin/mkdir key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:27.267:1267) : argc=1 a0=/usr/bin/mkdir
+type=CWD msg=audit(12/22/2026 09:04:27.267:1267) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:28.268:1268) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1669 auid=user uid=user gid=user tty=pts0 comm=df exe=/usr/bin/df key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:28.268:1268) : argc=1 a0=/usr/bin/df
+type=CWD msg=audit(12/22/2026 09:04:28.268:1268) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:29.269:1269) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1670 auid=user uid=user gid=user tty=pts0 comm=mv exe=/usr/bin/mv key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:29.269:1269) : argc=1 a0=/usr/bin/mv
+type=CWD msg=audit(12/22/2026 09:04:29.269:1269) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:30.270:1270) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1671 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:30.270:1270) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:04:30.270:1270) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:31.271:1271) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1665 pid=1672 auid=user uid=user gid=user tty=pts0 comm=git-diff exe=/usr/lib/git-core/git-diff key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:31.271:1271) : argc=1 a0=/usr/lib/git-core/git-diff
+type=CWD msg=audit(12/22/2026 09:04:31.271:1271) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:32.272:1272) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1673 auid=user uid=user gid=user tty=pts0 comm=sed exe=/usr/bin/sed key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:32.272:1272) : argc=1 a0=/usr/bin/sed
+type=CWD msg=audit(12/22/2026 09:04:32.272:1272) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:33.273:1273) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1439 pid=1674 auid=user uid=user gid=user tty=pts0 comm=gvfsd exe=/usr/bin/gvfsd key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:33.273:1273) : argc=1 a0=/usr/bin/gvfsd
+type=CWD msg=audit(12/22/2026 09:04:33.273:1273) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:34.274:1274) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1675 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:34.274:1274) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:04:34.274:1274) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:35.275:1275) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1676 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:35.275:1275) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:04:35.275:1275) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:36.276:1276) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1677 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:36.276:1276) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:04:36.276:1276) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:37.277:1277) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1678 auid=user uid=user gid=user tty=pts0 comm=git exe=/usr/bin/git key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:37.277:1277) : argc=1 a0=/usr/bin/git
+type=CWD msg=audit(12/22/2026 09:04:37.277:1277) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:38.278:1278) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1679 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:38.278:1278) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:04:38.278:1278) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:39.279:1279) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1678 pid=1680 auid=user uid=user gid=user tty=pts0 comm=git-log exe=/usr/lib/git-core/git-log key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:39.279:1279) : argc=1 a0=/usr/lib/git-core/git-log
+type=CWD msg=audit(12/22/2026 09:04:39.279:1279) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:40.280:1280) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1681 auid=user uid=user gid=user tty=pts0 comm=cat exe=/usr/bin/cat key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:40.280:1280) : argc=1 a0=/usr/bin/cat
+type=CWD msg=audit(12/22/2026 09:04:40.280:1280) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:41.281:1281) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1678 pid=1682 auid=user uid=user gid=user tty=pts0 comm=git-remote-https exe=/usr/lib/git-core/git-remote-https key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:41.281:1281) : argc=1 a0=/usr/lib/git-core/git-remote-https
+type=CWD msg=audit(12/22/2026 09:04:41.281:1281) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:42.282:1282) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1678 pid=1683 auid=user uid=user gid=user tty=pts0 comm=gpg exe=/usr/bin/gpg key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:42.282:1282) : argc=1 a0=/usr/bin/gpg
+type=CWD msg=audit(12/22/2026 09:04:42.282:1282) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:43.283:1283) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1648 pid=1684 auid=user uid=user gid=user tty=pts0 comm=make exe=/usr/bin/make key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:43.283:1283) : argc=1 a0=/usr/bin/make
+type=CWD msg=audit(12/22/2026 09:04:43.283:1283) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:44.284:1284) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1678 pid=1685 auid=user uid=user gid=user tty=pts0 comm=git-remote-https exe=/usr/lib/git-core/git-remote-https key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:44.284:1284) : argc=1 a0=/usr/lib/git-core/git-remote-https
+type=CWD msg=audit(12/22/2026 09:04:44.284:1284) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:45.285:1285) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1446 pid=1686 auid=user uid=user gid=user tty=pts0 comm=bash exe=/usr/bin/bash key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:45.285:1285) : argc=1 a0=/usr/bin/bash
+type=CWD msg=audit(12/22/2026 09:04:45.285:1285) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:46.286:1286) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1686 pid=1687 auid=user uid=user gid=user tty=pts0 comm=less exe=/usr/bin/less key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:46.286:1286) : argc=1 a0=/usr/bin/less
+type=CWD msg=audit(12/22/2026 09:04:46.286:1286) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:47.287:1287) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1678 pid=1688 auid=user uid=user gid=user tty=pts0 comm=git-diff exe=/usr/lib/git-core/git-diff key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:47.287:1287) : argc=1 a0=/usr/lib/git-core/git-diff
+type=CWD msg=audit(12/22/2026 09:04:47.287:1287) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:48.288:1288) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1686 pid=1689 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:48.288:1288) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:04:48.288:1288) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:49.289:1289) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1678 pid=1690 auid=user uid=user gid=user tty=pts0 comm=git-commit exe=/usr/lib/git-core/git-commit key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:49.289:1289) : argc=1 a0=/usr/lib/git-core/git-commit
+type=CWD msg=audit(12/22/2026 09:04:49.289:1289) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:50.290:1290) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1686 pid=1691 auid=user uid=user gid=user tty=pts0 comm=python3 exe=/usr/bin/python3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:50.290:1290) : argc=1 a0=/usr/bin/python3
+type=CWD msg=audit(12/22/2026 09:04:50.290:1290) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:51.291:1291) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1686 pid=1692 auid=user uid=user gid=user tty=pts0 comm=git exe=/usr/bin/git key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:51.291:1291) : argc=1 a0=/usr/bin/git
+type=CWD msg=audit(12/22/2026 09:04:51.291:1291) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:52.292:1292) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1686 pid=1693 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:52.292:1292) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:04:52.292:1292) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:53.293:1293) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1686 pid=1694 auid=user uid=user gid=user tty=pts0 comm=cat exe=/usr/bin/cat key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:53.293:1293) : argc=1 a0=/usr/bin/cat
+type=CWD msg=audit(12/22/2026 09:04:53.293:1293) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:54.294:1294) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1686 pid=1695 auid=user uid=user gid=user tty=pts0 comm=ps exe=/usr/bin/ps key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:54.294:1294) : argc=1 a0=/usr/bin/ps
+type=CWD msg=audit(12/22/2026 09:04:54.294:1294) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:55.295:1295) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1686 pid=1696 auid=user uid=user gid=user tty=pts0 comm=cp exe=/usr/bin/cp key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:55.295:1295) : argc=1 a0=/usr/bin/cp
+type=CWD msg=audit(12/22/2026 09:04:55.295:1295) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:56.296:1296) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1686 pid=1697 auid=user uid=user gid=user tty=pts0 comm=ls exe=/usr/bin/ls key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:56.296:1296) : argc=1 a0=/usr/bin/ls
+type=CWD msg=audit(12/22/2026 09:04:56.296:1296) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:57.297:1297) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1453 pid=1698 auid=user uid=user gid=user tty=pts0 comm=sh exe=/bin/sh key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:57.297:1297) : argc=1 a0=/bin/sh
+type=CWD msg=audit(12/22/2026 09:04:57.297:1297) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:58.298:1298) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1621 pid=1699 auid=user uid=user gid=user tty=pts0 comm=ld exe=/usr/bin/ld key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:58.298:1298) : argc=1 a0=/usr/bin/ld
+type=CWD msg=audit(12/22/2026 09:04:58.298:1298) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:04:59.299:1299) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1692 pid=1700 auid=user uid=user gid=user tty=pts0 comm=git-log exe=/usr/lib/git-core/git-log key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:04:59.299:1299) : argc=1 a0=/usr/lib/git-core/git-log
+type=CWD msg=audit(12/22/2026 09:04:59.299:1299) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:05:00.300:1300) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1692 pid=1701 auid=user uid=user gid=user tty=pts0 comm=git-commit exe=/usr/lib/git-core/git-commit key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:05:00.300:1300) : argc=1 a0=/usr/lib/git-core/git-commit
+type=CWD msg=audit(12/22/2026 09:05:00.300:1300) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:05:01.301:1301) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1686 pid=1702 auid=user uid=user gid=user tty=pts0 comm=mv exe=/usr/bin/mv key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:05:01.301:1301) : argc=1 a0=/usr/bin/mv
+type=CWD msg=audit(12/22/2026 09:05:01.301:1301) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:05:02.302:1302) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1686 pid=1703 auid=user uid=user gid=user tty=pts0 comm=git exe=/usr/bin/git key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:05:02.302:1302) : argc=1 a0=/usr/bin/git
+type=CWD msg=audit(12/22/2026 09:05:02.302:1302) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:05:03.303:1303) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1686 pid=1704 auid=user uid=user gid=user tty=pts0 comm=ssh exe=/usr/bin/ssh key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:05:03.303:1303) : argc=1 a0=/usr/bin/ssh
+type=CWD msg=audit(12/22/2026 09:05:03.303:1303) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:05:04.304:1304) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1686 pid=1705 auid=user uid=user gid=user tty=pts0 comm=grep exe=/usr/bin/grep key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:05:04.304:1304) : argc=1 a0=/usr/bin/grep
+type=CWD msg=audit(12/22/2026 09:05:04.304:1304) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:05:05.305:1305) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1686 pid=1706 auid=user uid=user gid=user tty=pts0 comm=grep exe=/usr/bin/grep key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:05:05.305:1305) : argc=1 a0=/usr/bin/grep
+type=CWD msg=audit(12/22/2026 09:05:05.305:1305) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:05:06.306:1306) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1703 pid=1707 auid=user uid=user gid=user tty=pts0 comm=git-status exe=/usr/lib/git-core/git-status key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:05:06.306:1306) : argc=1 a0=/usr/lib/git-core/git-status
+type=CWD msg=audit(12/22/2026 09:05:06.306:1306) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:05:07.307:1307) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1531 pid=1708 auid=user uid=user gid=user tty=pts0 comm=python3 exe=/usr/bin/python3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:05:07.307:1307) : argc=1 a0=/usr/bin/python3
+type=CWD msg=audit(12/22/2026 09:05:07.307:1307) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:05:08.308:1308) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1686 pid=1709 auid=user uid=user gid=user tty=pts0 comm=git exe=/usr/bin/git key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:05:08.308:1308) : argc=1 a0=/usr/bin/git
+type=CWD msg=audit(12/22/2026 09:05:08.308:1308) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:05:09.309:1309) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1439 pid=1710 auid=user uid=user gid=user tty=pts0 comm=gvfsd exe=/usr/bin/gvfsd key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:05:09.309:1309) : argc=1 a0=/usr/bin/gvfsd
+type=CWD msg=audit(12/22/2026 09:05:09.309:1309) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:05:10.310:1310) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1686 pid=1711 auid=user uid=user gid=user tty=pts0 comm=mv exe=/usr/bin/mv key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:05:10.310:1310) : argc=1 a0=/usr/bin/mv
+type=CWD msg=audit(12/22/2026 09:05:10.310:1310) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:05:11.311:1311) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1621 pid=1712 auid=user uid=user gid=user tty=pts0 comm=cc1 exe=/usr/lib/gcc/x86_64-linux-gnu/13/cc1 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:05:11.311:1311) : argc=1 a0=/usr/lib/gcc/x86_64-linux-gnu/13/cc1
+type=CWD msg=audit(12/22/2026 09:05:11.311:1311) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:05:12.312:1312) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1531 pid=1713 auid=user uid=user gid=user tty=pts0 comm=python3 exe=/usr/bin/python3 key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:05:12.312:1312) : argc=1 a0=/usr/bin/python3
+type=CWD msg=audit(12/22/2026 09:05:12.312:1312) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:05:13.313:1313) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1686 pid=1714 auid=user uid=user gid=user tty=pts0 comm=git exe=/usr/bin/git key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:05:13.313:1313) : argc=1 a0=/usr/bin/git
+type=CWD msg=audit(12/22/2026 09:05:13.313:1313) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:05:14.314:1314) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1453 pid=1715 auid=user uid=user gid=user tty=pts0 comm=sh exe=/bin/sh key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:05:14.314:1314) : argc=1 a0=/bin/sh
+type=CWD msg=audit(12/22/2026 09:05:14.314:1314) : cwd=/home/user
+type=SYSCALL msg=audit(12/22/2026 09:05:15.315:1315) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x7ffd items=2 ppid=1686 pid=1716 auid=user uid=user gid=user tty=pts0 comm=cp exe=/usr/bin/cp key=proc_exec
+type=EXECVE msg=audit(12/22/2026 09:05:15.315:1315) : argc=1 a0=/usr/bin/cp
+type=CWD msg=audit(12/22/2026 09:05:15.315:1315) : cwd=/home/user

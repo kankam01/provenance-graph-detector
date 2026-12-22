@@ -4,6 +4,17 @@ Detects rare, suspicious process behaviour on Linux by rebuilding the provenance
 
 Provenance is the record of how something came to be. For a running process, that record is the chain of programs that spawned it. This project reconstructs that chain as a directed graph, then ranks parent to child relationships by two things at once: how rare the pair is, and how much of the graph passes through the parent.
 
+## Quickstart
+
+```
+git clone https://github.com/kankam01/provenance-graph-detector
+cd provenance-graph-detector
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+python3 make_report.py
+```
+
+With no argument that runs on `examples/sample_capture.txt`, a synthetic capture committed with the repo, and writes `reports/summary.txt`, `reports/ranked_pairs.csv` and `reports/graph.png`. The planted-pair test runs with `python3 tests/injection_test.py`. For a real capture, see [Running it](#running-it).
+
 ## Why rarity alone is not enough
 
 Flagging every process pair that never appeared in a baseline sounds sensible and fails immediately. A real capture is full of housekeeping that happens once, boot scripts, package hooks, desktop helpers, and all of it looks novel. On a 25,635 event capture, 21.8% of the distinct pairs in the held out window had never been seen, and the top of a rarity only ranking was entirely background noise.
@@ -55,13 +66,16 @@ config/provenance.rules   auditd ruleset
 src/parse_audit.py        event grouping and field extraction
 src/graph.py              graph construction and bridging centrality
 src/detect.py             rarity scoring
-src/report.py             summary, CSV and graph output
+src/report.py             summary and CSV output
+src/visual.py             the graph picture
 make_report.py            one command end to end
+tests/injection_test.py   the planted-pair test
+examples/sample_capture.txt  synthetic capture used by the quickstart
 ```
 
 ## Limitations
 
-- Baseline length drives everything. A short capture produces a small, dense graph where bridging centrality saturates near 0.8 for every program and stops separating anything. The scoring needs hours of ordinary activity before the numbers mean something.
+- Baseline length drives everything. A short capture produces a small, sparse graph: bridging centrality concentrates in the two or three programs that sit between everything, and the pairs that get flagged do not run through them, so the structural term only breaks ties. The scoring needs hours of ordinary activity before that term separates anything.
 - An attacker using binaries already present in the baseline will not be flagged by rarity.
 - File level edges are collected by the ruleset but the detector currently ranks process pairs only.
 
